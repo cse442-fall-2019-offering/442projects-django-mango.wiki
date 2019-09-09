@@ -10,7 +10,13 @@ description (charfield)
 
 **_Group app_**
 
-**/groups** (POST)
+**/groups** (GET, POST)
+
+_GET_
+
+// returns all groups in order of recommendation for current user
+
+_POST_
 
 identity (charfield - primary key (6 digits))
 
