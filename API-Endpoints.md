@@ -1,6 +1,6 @@
 **/users** (GET, POST, PUT)
 
-email (emailfield)
+email (emailfield - (doesn't change))
 
 programming languages (M2M field with programming language model)
 
@@ -9,7 +9,7 @@ description (charfield)
 
 **/groups** (POST)
 
-identity (charfield - primary key)
+identity (charfield - primary key (6 digits))
 
 name (charfield)
 
