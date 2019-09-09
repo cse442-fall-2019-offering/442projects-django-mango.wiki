@@ -1,3 +1,5 @@
+**_Account app_**
+
 **/users** (GET, POST, PUT)
 
 email (emailfield - (doesn't change))
@@ -6,6 +8,7 @@ programming languages (M2M field with programming language model)
 
 description (charfield)
 
+**_Group app_**
 
 **/groups** (POST)
 
