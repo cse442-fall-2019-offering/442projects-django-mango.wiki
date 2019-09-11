@@ -4,7 +4,7 @@
 
 email (emailfield - (doesn't change))
 
-programming languages (M2M field with programming language model)
+languages (M2M field with language model)
 
 description (charfield)
 
