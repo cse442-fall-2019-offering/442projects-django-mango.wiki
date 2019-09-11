@@ -2,7 +2,7 @@
 
 _cd backend_
 
-Install dependencies: _pip i requirements.txt_
+Install dependencies: _pip install -r requirements.txt_
 
 Run server: _python manage.py runserver_
 
