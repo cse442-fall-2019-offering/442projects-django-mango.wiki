@@ -26,7 +26,7 @@ programming languages (M2M field)
 
 description (charfield)
 
-users (M2M field w/ User Model)
+members (M2M field w/ User Model)
 
 
 **/groups/{group_id}** (GET, PUT)
