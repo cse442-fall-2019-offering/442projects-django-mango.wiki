@@ -22,7 +22,7 @@ identity (charfield - primary key (6 digits))
 
 name (charfield)
 
-programming languages (M2M field)
+languages (M2M field)
 
 description (charfield)
 
@@ -35,7 +35,7 @@ identity (charfield - primary key) // Only for GET
 
 name (charfield)
 
-programming languages (M2M field)
+languages (M2M field)
 
 description (charfield)
 
