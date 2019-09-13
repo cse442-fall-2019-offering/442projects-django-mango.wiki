@@ -39,16 +39,16 @@ programming languages (M2M field)
 
 description (charfield)
 
-users // Only for GET
+members // Only for GET
 
 
 **/groups/{group_id}/join** (GET)
 
-// adds current user to users field
+// adds current user to members field
 
 
 **/groups/{group_id}/quit** (GET)
 
-// removes current user from users field
+// removes current user from members field
 
 // check if group is now empty, if empty remove
