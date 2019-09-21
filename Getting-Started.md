@@ -14,3 +14,17 @@ _cd frontend_
 Install dependencies: _npm i_
 
 Run server: _npm start_
+
+
+**Rebasing to Develop**
+
+> Try to always work on the latest version of develop, if possible.
+
+Get updated repository: _git fetch_
+
+If you have uncommitted code: _git stash_
+
+Rebasing to develop: _git rebase origin/develop_
+
+Retrieve uncommited code: _git stash pop_
+
