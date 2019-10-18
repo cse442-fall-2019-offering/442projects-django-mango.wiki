@@ -4,6 +4,9 @@ _cd backend_
 
 Install dependencies: _pip install -r requirements.txt_
 
+python manage.py makemigrations
+python manage.py migrate
+
 Run server: _python manage.py runserver_
 
 
