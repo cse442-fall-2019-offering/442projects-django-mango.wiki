@@ -6,7 +6,7 @@ Install dependencies: _pip install -r requirements.txt_
 
 Initialize database: _python manage.py makemigrations_
 
-_python manage.py migrate_
+                     _python manage.py migrate_
 
 Initialize programming languages: _python manage.py lang_
 
